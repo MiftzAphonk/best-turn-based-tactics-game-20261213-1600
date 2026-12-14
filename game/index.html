@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDEBORNE COMMAND — The Drowning Clock</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #082a3f; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Tideborne Command: turn-based tactics on a flooding map. Click a hero, move on blue tiles, attack red enemies, and stay on high ground as the Drowning Clock raises the tide."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
