@@ -12,6 +12,15 @@
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
+// TIDEBORNE COMMAND — The Drowning Clock (v2 placement push): a turn-based tactics campaign
+// where every battlefield floods on the Drowning Clock, so high ground, tide timing and
+// relic builds decide each chapter. This entrypoint hands the static game/ build to the
+// dossier builder unchanged; the authored game lives under game/src/.
+const tideborneEntryTitle = 'TIDEBORNE COMMAND — The Drowning Clock';
+const tideborneEntryVersion = 'v2';
+void tideborneEntryTitle;
+void tideborneEntryVersion;
+
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
